@@ -10,6 +10,8 @@ I am a Ph.D. student in [School of Data Science and Engineering](https://dase.ec
 - **Machine Learning:** meta-learning, incremental learning, transfer learning -->
 
 ## News
+- **[Nov. 2026]** Time Series Analysis Foundation Model (TimeSeek) is accepted to TPAMI 2026.
+
 - **[Sep. 2026]** Multimodal Time Series Foundation Model (HORAI) is accepted to NeurIPS 2026.
 
 - **[Sep. 2026]** Cross Model and Cross Modality Time Series Forecasting (CC-Time) is accepted to ICDE 2027.
