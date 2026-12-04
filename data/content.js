@@ -36,21 +36,22 @@ window.SITE_DATA = {
       scholar: "https://scholar.google.com/citations?user=xWrQThQAAAAJ&hl=en",
       github: "https://github.com/PengChen12"
     },
-    interests: [
-      "Temporal Representation & Modeling",
+    interests: [],
+    cvInterests: [
+      "Time Series Analytics",
       "Time Series Foundation Models",
       "Multimodal Learning"
     ],
     bioHtml: [
       `I am a Ph.D. student in the <a href="https://dase.ecnu.edu.cn/" target="_blank" rel="noopener">School of Data Science and Engineering</a> at <a href="https://www.ecnu.edu.cn/" target="_blank" rel="noopener">East China Normal University</a> and a member of the <a href="https://decisionintelligence.github.io/index" target="_blank" rel="noopener">Decision Intelligence Lab (DI@DaSE)</a>, advised by Prof. <a href="https://scholar.google.com/citations?hl=en&user=WMXNm88AAAAJ" target="_blank" rel="noopener">Chenjuan Guo</a>, Assoc. Prof. <a href="https://shuyang96.github.io/" target="_blank" rel="noopener">Yang Shu</a>, and Prof. <a href="https://binyangdk.github.io/" target="_blank" rel="noopener">Bin Yang</a>.`,
-      `My research focuses on <strong>time series analysis</strong>, investigating generalizable <strong>foundation models</strong> and <strong>multimodal reasoning</strong> over complex temporal dynamics for cloud, financial, and industrial systems:`,
+      `My research focuses on <strong>deep learning for time series</strong>, aiming to model, understand, and generalize across complex dynamics. Specifically, I study how <strong>time series foundation models</strong> generalize across domains and tasks, and how <strong>multimodal information</strong> supports forecasting and reasoning. My work targets real-world applications such as cloud resource management, financial analytics, and industrial systems. My primary research directions include:`,
       `<ul class="research-pillars">
-        <li><strong>Temporal Representation &amp; Modeling:</strong> Multi-scale dynamics, forecasting, and generation.</li>
-        <li><strong>Time Series Foundation Models:</strong> Multi-domain pretraining, adaptation, and evaluation.</li>
-        <li><strong>Multimodal Learning:</strong> Cross-modal alignment, fusion, and multimodal reasoning.</li>
+        <li><strong>Time Series Analytics</strong></li>
+        <li><strong>Time Series Foundation Models</strong></li>
+        <li><strong>Multimodal Learning</strong></li>
       </ul>`
     ],
-    calloutHtml: `Always open to academic discussions and collaborations — feel free to <a href="mailto:pchen@stu.ecnu.edu.cn">reach out</a>.`
+    calloutHtml: ""
   },
 
   education: [

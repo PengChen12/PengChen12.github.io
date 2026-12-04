@@ -230,9 +230,15 @@
       : DATA.news.slice(0, DATA.newsInitialCount || 6);
     const selectedPubs = DATA.publications.filter((item) => item.selected);
 
-    const interestsHtml = p.interests
-      .map((item) => `<span>${escapeHtml(item)}</span>`)
-      .join(`<span class="dot">·</span>`);
+    const interestsBlock =
+      Array.isArray(p.interests) && p.interests.length > 0
+        ? `<div>
+             <p class="micro-label">${state.style === "catalog" ? "Subjects" : "Interests"}</p>
+             <div class="interests-inline">${p.interests
+               .map((item) => `<span>${escapeHtml(item)}</span>`)
+               .join(`<span class="dot">·</span>`)}</div>
+           </div>`
+        : "";
 
     const heroHeader =
       state.style === "catalog"
@@ -265,10 +271,7 @@
                     <a class="contact-icon-link" href="#cv" title="Curriculum Vitae">${ICONS.cv}</a>
                   </div>
                 </div>
-                <div>
-                  <p class="micro-label">Subjects</p>
-                  <div class="interests-inline">${interestsHtml}</div>
-                </div>
+                ${interestsBlock}
               </div>
             </aside>
           </div>
@@ -299,10 +302,7 @@
                   <a class="contact-icon-link" href="#cv" title="Curriculum Vitae">${ICONS.cv}</a>
                 </div>
               </div>
-              <div>
-                <p class="micro-label">Interests</p>
-                <div class="interests-inline">${interestsHtml}</div>
-              </div>
+              ${interestsBlock}
             </div>
           </aside>
         </div>
@@ -549,7 +549,7 @@
           </div>
           <div class="cv-entry">
             <div class="cv-period">Focus</div>
-            <div style="font-size: 0.92rem; color: var(--fg);">${p.interests.map(escapeHtml).join(" · ")}</div>
+            <div style="font-size: 0.92rem; color: var(--fg);">${(p.cvInterests || p.interests || []).map(escapeHtml).join(" · ")}</div>
           </div>
         </div>
 
