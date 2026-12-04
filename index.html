@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peng Chen — East China Normal University</title>
+    <meta
+      name="description"
+      content="Academic homepage of Peng Chen, Ph.D. student at East China Normal University researching deep learning for time series analysis, foundation models, and multimodal reasoning."
+    />
+    <meta
+      name="keywords"
+      content="Peng Chen, East China Normal University, ECNU, Time Series Forecasting, Time Series Foundation Models, Multimodal Time Series, Pathformer, TimeSeek, HORAI, PATRA"
+    />
+    <link rel="canonical" href="https://pengchen12.github.io/" />
+    <link id="site-favicon" rel="icon" type="image/png" href="./assets/img/favicon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Peng Chen — Academic Homepage" />
+    <meta
+      property="og:description"
+      content="Ph.D. Student in Data Science and Engineering at East China Normal University. Research on Time Series Foundation Models, Multimodal Reasoning, and Forecasting."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pengchen12.github.io/" />
+
+    <!-- Editorial Typography: Newsreader + Instrument Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..600;1,400..600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./assets/css/colophon.css" />
+  </head>
+  <body data-style="margin">
+    <!-- Top Editorial Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#about" class="site-brand">Peng Chen</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about" class="nav-link is-active" data-nav="about">About</a>
+          <a href="#publications" class="nav-link" data-nav="publications">Publications</a>
+          <a href="#service" class="nav-link" data-nav="service">Service</a>
+          <a href="#cv" class="nav-link" data-nav="cv">CV</a>
+
+          <span class="nav-divider" aria-hidden="true"></span>
+
+          <div class="nav-controls">
+            <button
+              type="button"
+              id="style-toggle"
+              class="icon-btn"
+              title="Switch between Margin and Catalog layout"
+            >
+              Margin
+            </button>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="icon-btn"
+              aria-label="Toggle light and dark theme"
+              title="Toggle light / dark mode"
+            ></button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Dynamic View Container -->
+    <div class="site-shell">
+      <main id="app-main" role="main"></main>
+
+      <footer class="site-footer">
+        <span>© 2026 Peng Chen · East China Normal University</span>
+        <span>Set in Newsreader &amp; Instrument Sans · Colophon Editorial Style</span>
+      </footer>
+    </div>
+
+    <!-- High-Resolution Paper Architecture Lightbox -->
+    <div
+      class="lightbox-backdrop"
+      id="figure-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="lightbox-title"
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-top">
+          <span class="lightbox-venue" id="lightbox-venue"></span>
+          <div class="lightbox-controls">
+            <button type="button" class="icon-btn" id="lightbox-prev" title="Previous figure (←)">
+              ← Prev
+            </button>
+            <button type="button" class="icon-btn" id="lightbox-next" title="Next figure (→)">
+              Next →
+            </button>
+            <button type="button" class="icon-btn" id="lightbox-close" title="Close (Esc)">
+              Close ✕
+            </button>
+          </div>
+        </div>
+        <div class="lightbox-canvas">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <div class="lightbox-caption">
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <div class="pub-actions" id="lightbox-links"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Copy Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./data/content.js"></script>
+    <script src="./assets/js/colophon.js"></script>
+  </body>
+</html>
