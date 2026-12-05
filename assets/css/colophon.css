@@ -405,8 +405,27 @@ a {
   font-weight: 600;
   line-height: 1.1;
   letter-spacing: -0.024em;
-  margin: 0 0 10px;
+  margin: 0 0 18px;
   color: var(--fg);
+}
+
+.hero-name.has-subtitle {
+  margin-bottom: 10px;
+}
+
+.sidebar-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--fg-secondary);
+  text-align: center;
+}
+
+.sidebar-list span {
+  white-space: nowrap;
 }
 
 .hero-role {
@@ -1343,7 +1362,8 @@ body[data-style="catalog"] .pub-role-stamp {
     justify-content: flex-start;
   }
 
-  .interests-inline {
+  .interests-inline,
+  .sidebar-list {
     align-items: flex-start;
     text-align: left;
   }

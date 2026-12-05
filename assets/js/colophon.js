@@ -230,6 +230,31 @@
       : DATA.news.slice(0, DATA.newsInitialCount || 6);
     const selectedPubs = DATA.publications.filter((item) => item.selected);
 
+    const subtitleHtml =
+      p.showSubtitle === false
+        ? ""
+        : `<p class="hero-role">${escapeHtml(p.position)}, <a href="${escapeHtml(p.affiliationUrl)}" target="_blank" rel="noopener">${escapeHtml(p.affiliation)}</a></p>`;
+
+    const eduSidebarBlock =
+      Array.isArray(p.sidebarEducation) && p.sidebarEducation.length > 0
+        ? `<div>
+             <p class="micro-label">Education</p>
+             <div class="sidebar-list">${p.sidebarEducation
+               .map((item) => `<span>${escapeHtml(item)}</span>`)
+               .join("")}</div>
+           </div>`
+        : "";
+
+    const internSidebarBlock =
+      Array.isArray(p.sidebarInternships) && p.sidebarInternships.length > 0
+        ? `<div>
+             <p class="micro-label">Experience</p>
+             <div class="sidebar-list">${p.sidebarInternships
+               .map((item) => `<span>${escapeHtml(item)}</span>`)
+               .join("")}</div>
+           </div>`
+        : "";
+
     const interestsBlock =
       Array.isArray(p.interests) && p.interests.length > 0
         ? `<div>
@@ -250,8 +275,8 @@
           </div>
           <div class="profile-row">
             <div class="profile-main">
-              <h1 class="hero-name">${escapeHtml(p.name)}</h1>
-              <p class="hero-role">${escapeHtml(p.position)}, <a href="${escapeHtml(p.affiliationUrl)}" target="_blank" rel="noopener">${escapeHtml(p.affiliation)}</a></p>
+              <h1 class="hero-name ${p.showSubtitle === false ? "" : "has-subtitle"}">${escapeHtml(p.name)}</h1>
+              ${subtitleHtml}
               <div class="bio-prose prose">
                 ${p.bioHtml.map((para) => (para.trim().startsWith("<ul") ? para : `<p>${para}</p>`)).join("")}
               </div>
@@ -271,6 +296,8 @@
                     <a class="contact-icon-link" href="#cv" title="Curriculum Vitae">${ICONS.cv}</a>
                   </div>
                 </div>
+                ${eduSidebarBlock}
+                ${internSidebarBlock}
                 ${interestsBlock}
               </div>
             </aside>
@@ -279,8 +306,8 @@
         : `
         <div class="profile-row">
           <div class="profile-main">
-            <h1 class="hero-name">${escapeHtml(p.name)}</h1>
-            <p class="hero-role">${escapeHtml(p.position)}, <a href="${escapeHtml(p.affiliationUrl)}" target="_blank" rel="noopener">${escapeHtml(p.affiliation)}</a></p>
+            <h1 class="hero-name ${p.showSubtitle === false ? "" : "has-subtitle"}">${escapeHtml(p.name)}</h1>
+            ${subtitleHtml}
 
             <div class="bio-prose prose">
               ${p.bioHtml.map((para) => (para.trim().startsWith("<ul") ? para : `<p>${para}</p>`)).join("")}
@@ -302,6 +329,8 @@
                   <a class="contact-icon-link" href="#cv" title="Curriculum Vitae">${ICONS.cv}</a>
                 </div>
               </div>
+              ${eduSidebarBlock}
+              ${internSidebarBlock}
               ${interestsBlock}
             </div>
           </aside>
@@ -552,6 +581,20 @@
             <div style="font-size: 0.92rem; color: var(--fg);">${(p.cvInterests || p.interests || []).map(escapeHtml).join(" · ")}</div>
           </div>
         </div>
+
+        ${
+          Array.isArray(p.sidebarInternships) && p.sidebarInternships.length > 0
+            ? `<div class="section-block">
+                 <div class="section-header">
+                   <h2 class="section-title">Industry Experience</h2>
+                 </div>
+                 <div class="cv-entry">
+                   <div class="cv-period">Internships</div>
+                   <div style="font-size: 0.92rem; color: var(--fg);">${p.sidebarInternships.map(escapeHtml).join(" · ")}</div>
+                 </div>
+               </div>`
+            : ""
+        }
 
         <div class="section-block">
           <div class="section-header">

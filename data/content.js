@@ -36,6 +36,12 @@ window.SITE_DATA = {
       scholar: "https://scholar.google.com/citations?user=xWrQThQAAAAJ&hl=en",
       github: "https://github.com/PengChen12"
     },
+    showSubtitle: false,
+    sidebarEducation: [],
+    sidebarInternships: [
+      "Alibaba Cloud",
+      "Ant International"
+    ],
     interests: [],
     cvInterests: [
       "Time Series Analytics",
